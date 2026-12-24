@@ -45,7 +45,7 @@ the `/model-limits` command, which reports what was found.
 ### From GitHub (recommended)
 
 ```sh
-opencode plugin add github:sfudally/opencode-model-limits
+opencode plugin add github:Nopvzutys/opencode-model-limits
 ```
 
 Restart OpenCode. The plugin loads on startup, discovers metadata in

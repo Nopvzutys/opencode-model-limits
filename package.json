@@ -21,13 +21,13 @@
   ],
   "author": "Scott Fudally <swshifu@proton.me>",
   "license": "MIT",
-  "homepage": "https://github.com/sfudally/opencode-model-limits#readme",
+  "homepage": "https://github.com/Nopvzutys/opencode-model-limits#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sfudally/opencode-model-limits.git"
+    "url": "git+https://github.com/Nopvzutys/opencode-model-limits.git"
   },
   "bugs": {
-    "url": "https://github.com/sfudally/opencode-model-limits/issues"
+    "url": "https://github.com/Nopvzutys/opencode-model-limits/issues"
   },
   "engines": {
     "node": ">=20"
