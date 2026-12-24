@@ -1,0 +1,45 @@
+{
+  "name": "opencode-model-limits",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that fills in model limits, names, capabilities, and cost from each provider's own GET /models endpoint.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "models",
+    "context-window",
+    "vllm",
+    "openrouter"
+  ],
+  "author": "Scott Fudally <swshifu@proton.me>",
+  "license": "MIT",
+  "homepage": "https://github.com/sfudally/opencode-model-limits#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sfudally/opencode-model-limits.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sfudally/opencode-model-limits/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}

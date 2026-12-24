@@ -273,7 +273,7 @@ function modelsUrl(baseURL: string): string {
   return `${baseURL.replace(/\/+$/, "")}/models`
 }
 
-async function fetchEndpoint(endpoint: Endpoint): Promise<Map<string, Discovered>> {
+async function fetchEndpoint(endpoint: Pick<Endpoint, "baseURL" | "apiKey">): Promise<Map<string, Discovered>> {
   const headers: Record<string, string> = {}
   if (endpoint.apiKey && !endpoint.apiKey.startsWith("{")) headers.Authorization = `Bearer ${endpoint.apiKey}`
   const response = await fetch(modelsUrl(endpoint.baseURL), {
